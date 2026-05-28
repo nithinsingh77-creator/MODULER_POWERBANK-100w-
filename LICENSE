@@ -1,0 +1,43 @@
+MIT License
+
+Copyright (c) 2025 4S2P Power Bank Project Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+IMPORTANT SAFETY NOTICE:
+
+This project involves high-energy lithium-ion battery systems capable of
+causing fire, explosion, injury, or death if improperly handled, constructed,
+or used. By using this software, hardware designs, or documentation, you agree:
+
+1. You have adequate knowledge of lithium-ion battery safety
+2. You assume ALL risks associated with building and using this device
+3. You will implement appropriate safety measures including but not limited to:
+   - Proper BMS installation
+   - Fire-resistant enclosure
+   - Appropriate fusing and protection
+   - Safe charging practices
+4. The authors and contributors are NOT liable for any damages, injuries,
+   deaths, property loss, or any other negative outcomes resulting from
+   use of this project
+5. You comply with all local laws and regulations regarding battery systems
+
+THIS PROJECT IS FOR EDUCATIONAL AND HOBBYIST PURPOSES ONLY.

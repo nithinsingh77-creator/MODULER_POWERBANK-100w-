@@ -1,0 +1,33 @@
+# 4S2P 100W Smart Power Bank - Complete Bill of Materials
+# Generated: May 2025
+# Version: 1.0.0
+
+Category,Item,Specification,Quantity,Unit_Price_USD,Total_USD,Supplier_Link,Notes
+Battery Cells,Samsung 50E 21700,"5000mAh, 3.6V nominal",8,3.50,28.00,https://aliexpress.com/item/1005003456789,"Must be matched within 0.02V"
+Battery Cells,Samsung CJ 21700,"5000mAh alternative",8,3.25,26.00,https://aliexpress.com/item/1005004567890,"Alternative cell option"
+Power Module,IP2368 Board,"100W bidirectional PD",1,15.00,15.00,https://aliexpress.com/item/1005005678901,"Verify I2C support"
+BMS,4S 40A BMS,"With balance leads",1,8.00,8.00,https://aliexpress.com/item/1005006789012,"Must have 5-pin balance connector"
+Microcontroller,ESP32-S3 DevKit,"WROOM-1, 8MB Flash",1,9.00,9.00,https://mouser.com/ProductDetail/ESP32-S3,"Or equivalent board"
+Display,2.8 inch IPS,"ILI9341+GT911, SPI+I2C touch",1,12.00,12.00,https://aliexpress.com/item/1005007890123,"Capacitive touch required"
+ADC Module,ADS1115,"16-bit 4-channel",1,3.50,3.50,https://adafruit.com/product/1085,"Or compatible clone"
+Buck Converter,MP1584,"5V 3A adjustable",1,2.00,2.00,https://aliexpress.com/item/1005008901234,"Input 8-18V"
+USB-C Connector,Panel Mount,"100W rated",2,1.50,3.00,https://mouser.com/ProductDetail/USB-C,"For enclosure mounting"
+Resistor,680k Ohm,"1% metal film, 1/4W",1,0.05,0.05,https://mouser.com/ProductDetail/Resistors,"Cell 4 divider"
+Resistor,470k Ohm,"1% metal film, 1/4W",1,0.05,0.05,https://mouser.com/ProductDetail/Resistors,"Cell 3 divider"
+Resistor,330k Ohm,"1% metal film, 1/4W",1,0.05,0.05,https://mouser.com/ProductDetail/Resistors,"Cell 2 divider"
+Resistor,220k Ohm,"1% metal film, 1/4W",1,0.05,0.05,https://mouser.com/ProductDetail/Resistors,"Cell 1 divider"
+Resistor,100k Ohm,"1% metal film, 1/4W",4,0.05,0.20,https://mouser.com/ProductDetail/Resistors,"Common bottom resistor"
+Resistor,10k Ohm,"1% metal film, 1/4W",4,0.05,0.20,https://mouser.com/ProductDetail/Resistors,"Series protection"
+Capacitor,100nF,"X7R ceramic, 50V",4,0.05,0.20,https://mouser.com/ProductDetail/Capacitors,"Filter caps"
+Capacitor,10uF,"Electrolytic, 16V",2,0.10,0.20,https://mouser.com/ProductDetail/Capacitors,"Power filtering"
+Nickel Strips,Pure Nickel,"0.15mm x 8mm",1,5.00,5.00,https://aliexpress.com/item/1005009012345,"1 meter roll"
+Battery Holder,4S Frame,"Plastic with tabs",2,2.00,4.00,https://aliexpress.com/item/1005010123456,"Optional but recommended"
+PCB,Sensor Board,"Custom or prototype",2,5.00,10.00,https://jlcpcb.com,"For voltage dividers"
+Wire,Silicone,"18AWG, red/black",5,8.00,8.00,https://amazon.com/dp/B08XYZ123,"High temperature"
+Connectors,JST-XH 5pin,"Balance connector",2,0.50,1.00,https://aliexpress.com/item/1005011234567,"For BMS balance"
+Heat Shrink,Assorted,"Various sizes",1,5.00,5.00,https://amazon.com/dp/B08ABC456,"Insulation"
+Screws,M3 Assortment,"Various lengths",1,6.00,6.00,https://amazon.com/dp/B08DEF789,"For assembly"
+Standoffs,M3 Brass,"6mm, 10mm, 15mm",1,6.00,6.00,https://amazon.com/dp/B08GHI012,"For PCB mounting"
+3D Filament,PLA/PETG,"Any color",1,20.00,3.00,Local,"~50g for enclosure"
+Fish Paper,Insulation,"0.5mm thick",1,5.00,5.00,https://amazon.com/dp/B08JKL345,"Between cell rows"
+TOTAL,,,,,,,,125.00-135.00
